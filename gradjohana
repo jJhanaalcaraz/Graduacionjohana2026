@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invitación - Graduación Johana G. Alcaraz Madrigal</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:wght@500;600;700&family=Great+Vibes&display=swap');
+  :root{--gold:#b8862c;--dark:#191919;--red:#9d1016;--cream:#fffaf0}
+  *{box-sizing:border-box} body{margin:0;background:#eee;font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif;color:var(--dark);font-weight:600}
+  .phone{max-width:430px;margin:0 auto;background:var(--cream);box-shadow:0 0 35px #0003;min-height:100vh;overflow:hidden}
+  .hero{position:relative;min-height:860px;background:url('https://invitio.events/_next/image?q=75&url=https%3A%2F%2Fovjstvkjedyscwyfnoma.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fbloques%2F013df460-de78-424d-ab30-30824c00fc53%2F3f055649-bc1f-454e-a0e5-5de75c0ad637%2Fc4f9b7ee-ce6f-4769-ad71-f38ea875eeca.jpeg&w=3840') center/cover no-repeat;padding:330px 28px 40px;text-align:center}
+  .kicker{font-family:'Cinzel',Georgia,serif;font-size:25px;letter-spacing:3.5px;color:var(--gold);font-weight:800;text-transform:uppercase;margin-bottom:14px;text-shadow:0 2px 3px #fff,0 0 1px #000}
+  h1{font-family:'Great Vibes','Cormorant Garamond',Georgia,serif;font-size:56px;line-height:1.02;margin:0 0 18px;color:#111;text-shadow:0 2px 4px #fff,0 0 1px #000;font-weight:400}
+  .date{font-family:'Cinzel',Georgia,serif;font-size:25px;color:#7a5717;font-weight:800;margin-top:15px;text-shadow:0 1px 2px #fff}.time{font-family:'Cinzel',Georgia,serif;font-size:23px;margin-top:6px;font-weight:700;text-shadow:0 1px 2px #fff}.quote{margin:95px 8px 0;font-size:22px;line-height:1.5;font-style:italic;color:#1f1f1f;text-shadow:0 1px 2px #fff;font-weight:700}.sig{margin-top:18px;font-size:20px;color:#6e4e15;text-shadow:0 1px 2px #fff;font-weight:700}
+  .section{padding:42px 28px;text-align:center;background:#fffdf8;border-top:1px solid #ead9ad}.section.alt{background:#151515;color:white}.section h2{font-family:'Cinzel',Georgia,serif;font-size:31px;margin:0 0 24px;color:var(--gold);letter-spacing:1.3px;text-transform:uppercase;font-weight:800}.mention{margin:22px 0}.mention .label{font-family:'Cinzel',Georgia,serif;font-size:22px;color:var(--red);font-weight:800;letter-spacing:.4px}.mention .names{font-size:23px;margin-top:8px;line-height:1.45;font-weight:700}
+  .photo{width:100%;display:block}.caption{font-family:'Cinzel',Georgia,serif;font-size:24px;padding:20px 18px;background:#111;color:white;text-align:center;font-weight:800;letter-spacing:1.2px}.grad{padding:0;background:#111}.grad .smallcap{font-family:'Great Vibes','Cormorant Garamond',Georgia,serif;font-size:38px;color:white;padding:22px;text-align:center;font-weight:400}
+  .program{display:grid;gap:16px;margin-top:10px}.item{display:flex;align-items:center;justify-content:space-between;border:1px solid #e1c77d;background:#fff;border-radius:16px;padding:16px 18px;box-shadow:0 4px 12px #0001}.item b{font-size:20px;font-weight:700}.item span{font-family:'Cinzel',Georgia,serif;color:#8a651a;font-size:17px;font-weight:800}.alt .item{background:#242424;border-color:#88651e}.alt .item span{color:#e1bd58}
+  .address{font-size:21px;line-height:1.5;margin-bottom:22px;font-weight:700}.btn{display:inline-block;padding:12px 20px;border-radius:999px;background:linear-gradient(90deg,#b8862c,#e2c15c,#b8862c);color:#111;text-decoration:none;font-family:'Cinzel',Georgia,serif;font-weight:800}.codes{font-size:24px;line-height:1.75;font-weight:700}.footer{padding:25px;text-align:center;font-size:14px;background:#0d0d0d;color:#ddd;font-weight:600}
+  @media print{body{background:white}.phone{box-shadow:none;max-width:none}.hero{min-height:100vh}.section{break-inside:avoid}.btn{border:1px solid #b8862c}}
+</style>
+</head>
+<body>
+<main class="phone">
+  <section class="hero">
+    <div class="kicker">Graduación</div>
+    <h1>Johana G. Alcaraz Madrigal</h1>
+    <div class="date">18 de julio de 2026</div>
+    <div class="time">08:00 pm</div>
+    <div class="quote">“Cierro una etapa increíble con la mochila llena de recuerdos y la mente lista para aprender más.”</div>
+    <div class="sig">- Johana Alcaraz</div>
+  </section>
+
+  <section class="section">
+    <h2>Menciones especiales</h2>
+    <div class="mention"><div class="label">Padres</div><div class="names">Enrique Alcaraz y Guadalupe Madrigal</div></div>
+    <div class="mention"><div class="label">Padrinos</div><div class="names">Alejandro Madrigal y Karina Ramírez</div></div>
+  </section>
+
+  <section class="grad">
+    <img class="photo" src="https://invitio.events/_next/image?q=75&url=https%3A%2F%2Fovjstvkjedyscwyfnoma.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fbloques%2F9d633311-cb8b-452a-a5ec-ae8dd5ae7123%2Ff6783490-4d9a-4627-9247-7185930714a4%2F5c9d7cef-c2b2-47a9-b2db-29202d65c723.jpeg&w=3840" alt="Generación 2022-2026">
+    <div class="caption">Generación 2022-2026</div>
+    <img class="photo" src="https://invitio.events/_next/image?q=75&url=https%3A%2F%2Fovjstvkjedyscwyfnoma.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fbloques%2F9d633311-cb8b-452a-a5ec-ae8dd5ae7123%2Fdea71477-75a5-41b4-b2cf-d93cdda576f7%2F5607acfe-6d05-4716-afb1-99866582d900.jpeg&w=3840" alt="Graduada">
+    <div class="smallcap">Graduada</div>
+  </section>
+
+  <section class="section alt">
+    <h2>Programa</h2>
+    <div class="program">
+      <div class="item"><b>Recepción en salón</b><span>07:30 pm hrs.</span></div>
+      <div class="item"><b>Inicio de ceremonia</b><span>08:00 pm hrs.</span></div>
+      <div class="item"><b>Comida</b><span>08:30 pm hrs.</span></div>
+      <div class="item"><b>Fiesta</b><span>09:30 pm hrs.</span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Salón de eventos</h2>
+    <div class="address">2CW5+2GP Cdad. Constitución,<br>Baja California Sur, México</div>
+    <a class="btn" href="https://maps.google.com/?q=2CW5%2B2GP%20Cdad.%20Constituci%C3%B3n%2C%20Baja%20California%20Sur%2C%20Mexico">Abrir en Google Maps</a>
+  </section>
+
+  <section class="section alt">
+    <h2>Códigos</h2>
+    <div class="codes">Semiformal<br>No color rojo<br>Regalo en efectivo</div>
+  </section>
+
+  <div class="footer">Invitación de Graduación - Johana G. Alcaraz Madrigal</div>
+</main>
+</body>
+</html>
